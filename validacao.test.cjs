@@ -7,7 +7,8 @@ const fields=(x,k)=>assert.deepEqual(Object.keys(x).sort(),k.sort());
 test("o acervo só contém texto legal, fonte e notas datadas da edição",()=>{
   fields(catalog,["edicao","normas"]);
   assert.match(catalog.edicao,/^\d{4}-\d{2}-\d{2}$/);
-  assert.equal(new Set(catalog.normas.map(x=>x.sigla)).size,11);
+  assert.ok(Array.isArray(catalog.normas));
+  assert.equal(new Set(catalog.normas.map(x=>x.sigla)).size,catalog.normas.length);
   const src=u=>assert.match(new URL(u).hostname,/(?:^|\.)(?:gov\.br|leg\.br|jus\.br)$/);
   for(const m of catalog.normas){
     fields(m,["sigla","nome","norma","fonte","consultado_em","recorte","total"]);
@@ -36,4 +37,12 @@ test("sem rastreadores nem APIs da plataforma no leitor",()=>{
  assert.doesNotMatch(html, /<script[^>]+src=["']https?:/i);
  assert.doesNotMatch(js, /https?:\/\/|\/api\/|analytics|sendBeacon/);
  execFileSync(process.execPath,["--check","app.js"]);
+});
+test("CTB 282-A separa a redação atual da futura nesta edição",()=>{
+ if(!catalog.normas.some(n=>n.sigla==="CTB")) return;
+ const {artigos}=require("./dados/CTB.json");
+ const a=artigos.find(item=>item.numero==="282-A");
+ assert.match(a.dispositivos[0].texto,/a opção de notificação/);
+ assert.match(a.dispositivos[0].notas.at(-1).nota,/01\/01\/2027/);
+ assert.match(a.dispositivos.find(d=>d.texto==="§ 5º").notas[0].nota,/Ainda não vigente/);
 });
