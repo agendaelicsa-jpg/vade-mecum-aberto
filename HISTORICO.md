@@ -1,5 +1,9 @@
 # Histórico
 
+## 15/12/2026: Lei de Execução Penal
+
+- Conferidos e corrigidos sete dispositivos. O art. 154 recuperou o verbo que indica o dever do juiz; o veto do parágrafo único do art. 146-B tem indicação no próprio dispositivo e fonte oficial.
+
 ## 15/12/2026: Lei Orgânica de Goiânia
 
 - Acrescentados 22 artigos das Disposições Transitórias com endereços próprios; 10 artigos permanentes conferidos com a compilação da Câmara.
