@@ -1,5 +1,9 @@
 # Histórico
 
+## 15/12/2026: Separação das Disposições Transitórias de Goiânia
+
+- Removidas as cópias de dispositivos transitórios indevidamente anexadas aos arts. 3º, 4º e 12 permanentes. Os originais continuam nos artigos transitórios correspondentes. No art. 115, restaurada a numeração do inciso XIV.
+
 ## 15/12/2026: Lei de Drogas
 
 - Aplicadas as cinco redações provisórias dos arts. 63, 63-C e 64, com indicação da MP 1.405/2026 e link para a tramitação.
