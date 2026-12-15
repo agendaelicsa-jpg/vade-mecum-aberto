@@ -1,5 +1,11 @@
 # Histórico
 
+## 15/12/2026 · Processo administrativo, mandado de segurança e acesso à informação
+
+- Acrescentadas três normas com 158 artigos, fontes oficiais e recorte de revisão no catálogo.
+- No mandado de segurança, as notas distinguem o texto histórico dos efeitos da ADI 4.296.
+- A publicação não equivale a uma certificação jurídica integral do acervo.
+
 ## 14/12/2026 — Nota de vigência e cópias personalizadas
 - O art. 282-A do CTB distingue a regra atual da alteração prevista para 01/01/2027.
 - A validação aceita edições com catálogos de tamanhos diferentes.
