@@ -1,5 +1,11 @@
 # Histórico
 
+## 15/12/2026 · Correções pontuais na Constituição e na LEP
+
+- Constituição: cinco novos artigos e seis artigos alterados pela EC 143/2026, com fonte da emenda e vigência.
+- LEP: art. 53, IV remete ao art. 88, conforme o Planalto.
+- Datas de consulta do acervo integral não mudaram; o catálogo indica as conferências pontuais.
+
 ## 15/12/2026 · Processo administrativo, mandado de segurança e acesso à informação
 
 - Acrescentadas três normas com 158 artigos, fontes oficiais e recorte de revisão no catálogo.
