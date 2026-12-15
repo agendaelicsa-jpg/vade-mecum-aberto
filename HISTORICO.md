@@ -1,5 +1,10 @@
 # Histórico
 
+## 15/12/2026: Complemento da Constituição
+
+- Aplicada a EC 143/2026 nos arts. 109, § 2º, e 212-A, XV. O texto anterior do Fundeb consta somente como nota histórica.
+- Identificados os dispositivos revogados do art. 156 e removidos dois fragmentos de importação dos arts. 7º e 12.
+
 ## 15/12/2026: Lei de Execução Penal
 
 - Conferidos e corrigidos sete dispositivos. O art. 154 recuperou o verbo que indica o dever do juiz; o veto do parágrafo único do art. 146-B tem indicação no próprio dispositivo e fonte oficial.
