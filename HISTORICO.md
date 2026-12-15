@@ -1,5 +1,9 @@
 # Histórico
 
+## 15/12/2026: Lei Orgânica de Goiânia
+
+- Acrescentados 22 artigos das Disposições Transitórias com endereços próprios; 10 artigos permanentes conferidos com a compilação da Câmara.
+
 ## 15/12/2026 · Licitações, improbidade e responsabilidade fiscal
 
 - Acrescentadas três normas (314 artigos). Licitações distingue valores originais de valores de 2026 e identifica a transcrição do art. 178.
