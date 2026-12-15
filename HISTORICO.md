@@ -1,5 +1,11 @@
 # Histórico
 
+## 15/12/2026 · Licitações, improbidade e responsabilidade fiscal
+
+- Acrescentadas três normas (314 artigos). Licitações distingue valores originais de valores de 2026 e identifica a transcrição do art. 178.
+- Improbidade separa o texto promulgado de notas com links para os julgamentos do STF.
+- A Lei de Responsabilidade Fiscal identifica aplicação do art. 41-A a partir de 01/01/2027.
+
 ## 15/12/2026 · Correções pontuais na Constituição e na LEP
 
 - Constituição: cinco novos artigos e seis artigos alterados pela EC 143/2026, com fonte da emenda e vigência.

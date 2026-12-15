@@ -1,6 +1,6 @@
 # Vade Mecum Aberto
 
-Coleção independente de legislação brasileira para leitura, estudo e reutilização. O acervo reúne 14 normas federais, estaduais e municipais. O leitor é estático: não exige contas, banco de dados nem acesso à plataforma da academia.
+Coleção independente de legislação brasileira para leitura, estudo e reutilização. O acervo reúne 17 normas federais, estaduais e municipais. O leitor é estático: não exige contas, banco de dados nem acesso à plataforma da academia.
 
 ## Uso e cópia
 - Acesse o [Vade Mecum Aberto](https://agendaelicsa-jpg.github.io/vade-mecum-aberto/), ou execute `python -m http.server 8080` nesta pasta e abra <http://localhost:8080>.
