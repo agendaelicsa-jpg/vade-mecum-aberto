@@ -1,5 +1,11 @@
 # Histórico
 
+## 15/12/2026: Código Civil, CTB e ECA
+
+- Código Civil: incluído o § 6º do art. 206, com fonte e data de vigência.
+- CTB: conferidos o Anexo I vinculado ao art. 4º, a medida administrativa do art. 176 e os arts. 181 e 231.
+- ECA: corrigida a apresentação do veto no art. 89-A e identificadas as transcrições históricas do Código Penal no art. 263.
+
 ## 15/12/2026: Separação das Disposições Transitórias de Goiânia
 
 - Removidas as cópias de dispositivos transitórios indevidamente anexadas aos arts. 3º, 4º e 12 permanentes. Os originais continuam nos artigos transitórios correspondentes. No art. 115, restaurada a numeração do inciso XIV.
