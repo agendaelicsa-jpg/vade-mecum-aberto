@@ -1,5 +1,9 @@
 # Histórico
 
+## 15/12/2026: Lei de Drogas
+
+- Aplicadas as cinco redações provisórias dos arts. 63, 63-C e 64, com indicação da MP 1.405/2026 e link para a tramitação.
+
 ## 15/12/2026: Complemento da Constituição
 
 - Aplicada a EC 143/2026 nos arts. 109, § 2º, e 212-A, XV. O texto anterior do Fundeb consta somente como nota histórica.
