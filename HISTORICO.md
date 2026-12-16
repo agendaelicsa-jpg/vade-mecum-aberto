@@ -1,5 +1,9 @@
 # Histórico
 
+## 15/12/2026 — Sincronização do catálogo aberto
+- As 17 normas do catálogo agora usam a edição consolidada: 6853 artigos, incluindo registros históricos identificados no texto.
+- Foram incluídos apenas textos legais, notas e fontes públicas oficiais.
+
 ## 15/12/2026: Código Civil, CTB e ECA
 
 - Código Civil: incluído o § 6º do art. 206, com fonte e data de vigência.
